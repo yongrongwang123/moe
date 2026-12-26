@@ -1,8 +1,3 @@
-[![](https://github.com/fox0430/moe/workflows/Build/badge.svg)](https://github.com/fox0430/moe/workflows/Build)
-[![](https://github.com/fox0430/moe/workflows/CFF/badge.svg)](https://github.com/fox0430/moe/workflows/CFF)
-[![](https://github.com/fox0430/moe/workflows/Tests/badge.svg)](https://github.com/fox0430/moe/workflows/Tests)
-[![](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-
 ## moe
 
 A command line based editor inspired by Vim written in Nim.
@@ -15,7 +10,7 @@ This project's goals are easily customizable, high productivity, user friendly, 
 
 - Written in [Nim](https://nim-lang.org)
 
-- [Selectable buffer backend](https://github.com/fox0430/moe/blob/develop/documents/features.md#buffer-backends) ( >= 0.5.0 )
+- [Selectable buffer backend](https://github.com/fox0430/moe/blob/develop/documents/features.md#buffer-backends)
   - GapBuffer
   - Sqrt Decomposition
   - Rope (B-tree)
@@ -79,7 +74,7 @@ This project's goals are easily customizable, high productivity, user friendly, 
 
 - Incremental search
 
-- Fuzzy search (WIP)
+- Fuzzy search
 
 - Auto save
 
@@ -109,7 +104,7 @@ This project's goals are easily customizable, high productivity, user friendly, 
 
 - Macros
 
-- Terminal ( >= 0.5.0 )
+- Terminal
 
 - Language Server Protocol (WIP)
 
@@ -177,35 +172,17 @@ We recommend Linux environments.
 
 - [wl-clipboard](https://github.com/bugaevc/wl-clipboard) (Option on GNU/Linux)
 
-Version <= 0.4.0 (Ncurses base)
-
-- [Ncurses](https://invisible-island.net/ncurses) 6.1 or higher
-
-```sh
-nimble install moe
-```
-
-Check [detail](https://github.com/fox0430/moe/blob/v0.4.0/documents/overview.md)
-
-Version >= 0.5.0 ([Celina](https://github.com/fox0430/celina) base)
-
 ```sh
 nimble refresh               # Update the nimble package list
-nimble install -y moe@#head  # Install moe from the head of the GitHub repository
+nimble install -y moe        # Install the latest release
+nimble install -y moe@#head  # Or install from the head of the GitHub repository
 ```
 
 Check [detail](https://github.com/fox0430/moe/blob/develop/documents/overview.md)
 
 ## Usage
 
-[Documents (Celina base)](https://github.com/fox0430/moe/blob/develop/documents/index.md)
-
-[Documents (Ncurses base)](https://github.com/fox0430/moe/tree/v0.4.0/documents)
-
-The index.md and configfile.md in the Ncurses base documents link to the
-develop branch, which describes the Celina base. Open the files from the list
-above instead, and use the
-[v0.4.0 example configuration](https://github.com/fox0430/moe/blob/v0.4.0/example/moerc.toml).
+[Documents](https://github.com/fox0430/moe/blob/develop/documents/index.md)
 
 ### Embedding Moe
 
